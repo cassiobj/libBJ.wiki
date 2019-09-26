@@ -53,6 +53,17 @@ Show inits html tags.<br>
 **Example:**<br>
 `$tHTML->initShow();`
 
+### setBackgroundBody (\<string color\>)
+Set class style body.<br>
+**Example:**<br>
+`$tHTML->setStyleBody("black");` or `$tHTML->setStyleBody("#39364f");`
+
+### setStyleBody (\<class\>)
+Set class style body.<br>
+**Example:**<br>
+`$tHTML->setStyleBody("bodyHelloWorld");`
+
+
 ### setTitle (\<String\>)
 Inform T_HTML component the title page that will be showed over navigator tab bar.<br>
 **Example:**<br>
@@ -62,5 +73,6 @@ Inform T_HTML component the title page that will be showed over navigator tab ba
 Show all headers html tags.<br>
 **Example:**<br>
 `$tHTML->showHead();`
+
 
 
