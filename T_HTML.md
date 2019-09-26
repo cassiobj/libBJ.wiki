@@ -42,6 +42,16 @@ Inform T_HTML component which kind viewport will be used in site. It can be used
 **Example:**<br>
 `$tHTML->addViewPort("width=device-width, initial-scale=1");`
 
+### closeAllBody ()
+Close all bodys opened.<br>
+**Example:**<br>
+`$tHTML->closeAllBody();`
+
+### closeBody ()
+Close last body opened.<br>
+**Example:**<br>
+`$tHTML->closeBody();`
+
 ### endShow ()
 Close html tags.<br>
 **Example:**<br>
@@ -53,8 +63,16 @@ Show inits html tags.<br>
 **Example:**<br>
 `$tHTML->initShow();`
 
+
+### openBody ([name/id body])
+Show body html tag. Name/id is optional.<br>
+You can open more than one body per page, including nested body calls.
+**Example:**<br>
+`$tHTML->opendBody();` or `$tHTML->opendBody("mainBody");`
+
+
 ### setBackgroundBody (\<string color\>)
-Set class style body.<br>
+Set background color.<br>
 **Example:**<br>
 `$tHTML->setStyleBody("black");` or `$tHTML->setStyleBody("#39364f");`
 
