@@ -27,9 +27,24 @@ $tHTML->endShow();<br>
 
 ## Methods
 
+### addCSSFile (\<alias\>, \<file\>)
+Add into T_HTML some Style CSS file declaration .<br>
+**Example:**<br>
+`$tHTML->addCSSFile("boot_cs", "bootstrap-3.3.7-dist/css/bootstrap.min.css");`
+
+### addScriptFile (\<alias\>, \<file\>)
+Add into T_HTML some javascript file declaration .<br>
+**Example:**<br>
+`$tHTML->addScriptFile("jquery", "scripts/jquery-1.11.0.js");`
+
 ### addViewPort (\<String\>)
 Inform T_HTML component which kind viewport will be used in site. It can be used for design responsible sites.<br>
 **Example:**<br>
 `$tHTML->addViewPort("width=device-width, initial-scale=1");`
+
+### setTitle (\<String\>)
+Inform T_HTML component the title page that will be showed over navigator tab bar.<br>
+**Example:**<br>
+`$tHTML->setTitle("Hello World Page");`
 
 
