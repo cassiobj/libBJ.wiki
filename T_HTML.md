@@ -42,9 +42,25 @@ Inform T_HTML component which kind viewport will be used in site. It can be used
 **Example:**<br>
 `$tHTML->addViewPort("width=device-width, initial-scale=1");`
 
+### endShow ()
+Close html tags.<br>
+**Example:**<br>
+`$tHTML->endShow();`
+
+
+### initShow ()
+Show inits html tags.<br>
+**Example:**<br>
+`$tHTML->initShow();`
+
 ### setTitle (\<String\>)
 Inform T_HTML component the title page that will be showed over navigator tab bar.<br>
 **Example:**<br>
 `$tHTML->setTitle("Hello World Page");`
+
+### showHead ()
+Show all headers html tags.<br>
+**Example:**<br>
+`$tHTML->showHead();`
 
 
