@@ -49,6 +49,27 @@ Return form name.<br>
 **Example:**<br>
 `$nameForm = $TForm->getName();`<br>
 
+### setFormAction("\<url\>")
+Set url action of form. It overrides constructor method declaration.<br>
+**Example:**<br>
+`$TForm->setFormAction("test.php");`<br>
+
+### setFormMethodGet()
+Set form method for GET Method. It overrides constructor method declaration.<br>
+**Example:**<br>
+`$TForm->setFormMethodGet();`<br>
+
+### setFormMethodPost()
+Set form method for POST Method. It overrides constructor method declaration.<br>
+**Example:**<br>
+`$TForm->setFormMethodPost();`<br>
+
+
+### setID(<id Form>)
+Set id name form. The method override constructor name declaration.<br>
+**Example:**<br>
+`$TForm->setID("billForm");`<br>
+
 ### setName(<nameForm>)
 Set form name. The method override constructor name declaration.<br>
 **Example:**<br>
