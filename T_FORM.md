@@ -44,3 +44,12 @@ or<br>
 or <br>
 `$TForm = new T_FORM("billForm", "POST", "billInsert.php");`<br>
 
+### getName()
+Return form name.<br>
+**Example:**<br>
+`$nameForm = $TForm->getName();`<br>
+
+### setName(<nameForm>)
+Set form name. The method override constructor name declaration.<br>
+**Example:**<br>
+`$TForm->setName("billForm");`<br>
