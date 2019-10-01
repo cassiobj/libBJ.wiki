@@ -13,13 +13,19 @@ $tHTML->setCharset("UTF-8");
 
 
 
-// all others elements after form declaration here.
+// all others objects after could be declared and programed here.
 
 $tHTML->initShow();<br>
 $tHTML->showHead();<br>
 $tHTML->openBody();<br>
 
-// Display here other components and/or scripts details.
+$tForm = new T_FORM("formHelloWorld", "GET");<br>
+$tForm->openForm();<br>
+
+// elements inside form must be inserted or showed here.
+
+$tForm->closeForm();<br>
+
 
 $tHTML->closeBody();<br>
 $tHTML->endShow();<br>
