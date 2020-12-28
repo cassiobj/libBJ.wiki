@@ -8,17 +8,19 @@ require "lib/libBJ.php";
 
 $tHTML = T_HTML::getInstance();
 
-$tHTML->setTitle("Form Object Test");<br>
-$tHTML->setCharset("UTF-8");
 
-$tSession = T_SESSION::getInstance();
-$tSessao->validateSession();
-$idUser = $tSessao->getNumKey('idUser');
-$idUserGroup = $tSessao->getNumKey('idUserGroup');
-$title = $tSessao->getKey('title');
-
-// all others objects after could be declared and programed here.
-
+$tSession = T_SESSION::getInstance();<br>
+$tSessao->validateSession();<br>
+$idUser = $tSessao->getNumKey('idUser');<br>
+$idUserGroup = $tSessao->getNumKey('idUserGroup');<br>
+$title = $tSessao->getKey('title');<br>
+<br>
+$tHTML->setTitle($title);<br>
+$tHTML->setCharset("UTF-8");<br>
+<br>
+<br>
+// all others objects after could be declared and programed here.<br>
+<br>
 $tHTML->initShow();<br>
 $tHTML->showHead();<br>
 $tHTML->openBody();<br>
