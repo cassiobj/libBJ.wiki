@@ -192,6 +192,20 @@ or<br>
 `$tableForm->show(); // print tableForm table html and all its content ` <br>
 
 
+### setHeader(\<row\>, \<col\>, \<content\> )
+Insert content inside cell header table object to be converted and printed on real time inside html TH cell.<br>
+<br>
+If programmer doenst inform all rows and cols positions, the table object inserts colspan and rowspan parameters automatically also for TH when html is printed.<br>
+The content can be an object or data information (string or numeric as example) <br>
+Parameter:<br>
+Content. <br>
+**Example:**<br>
+`$tTabUser = new T_TABLE(); // create table for show messages via javascript `<br> 
+`$tTabUser->setHeader(0,0, 'ID'); `<br>
+`$tTabUser->setHeader(0,1, 'Name'); `<br>
+`$tTabUser->setHeader(0,2, 'Zip Code'); `<br>
+
+
 ### setAfterShow(\<script\>)
 Insert javascript code after table html printed .<br>
 Parameter:<br>
