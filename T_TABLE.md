@@ -54,6 +54,15 @@ isBootStrap - Boolean parameter that indicates if bootstrap mode is activated or
 or<br>
 `$table = new T_TABLE(true);`<br>
 
+### getAfterShow()
+Return java script code that was inserted in setAfterShow .<br>
+Return Type: String<br>
+String with javascript code.<br>
+**Example:**<br>
+`$script = $table->getAfterShow();`<br>
+
+
+
 ### getBeforeShow()
 Return java script code that was inserted in setBeforeShow .<br>
 Return Type: String<br>
@@ -154,6 +163,42 @@ Return Type: String <br>
 String with widthvalue (the same value that you set)<br>
 **Example:**<br>
 `$tableHeight= $table->getWidth();`<br>
+
+### set(\<row\>, \<col\>, \<content\> )
+Insert content inside cell table object to be converted and printed on real time inside html TD cell.<br>
+<br>
+If programmer doenst inform all rows and cols positions, the table object inserts colspan and rowspan parameters automatically when html is printed.<br>
+The content can be an object or data information (string or numeric as example) <br>
+Parameter:<br>
+Content. <br>
+**Example:**<br>
+`$txtName = new T_TEXT("txtName", "TEXT", 60); `<br>
+`$txtName->setClass("inputForm");`<br>
+` `<br>
+`$table->set(0,0, "Name: ") ;`<br>
+`$table->set(0,1, $txtName ) ;`<br>
+or<br>
+`$tTabMessage = new T_TABLE(); // create table for show messages via javascript `<br> 
+`$tTabMessage->set(0,0, 'Message: '); `<br>
+`$tTabMessage->set(0,1, ' '); `<br>
+`$tTabMessage->cell(0,1)->setName('tdMessage'); // giving a name for a cell to manipulate via javascript  `<br>
+` `<br>
+` `<br>
+`$tableForm->set(0,0, "Name: ") ; // Set label string into object cell `<br>
+`$tableForm->set(0,1, $txtName ) ; // Set input object inside object cell     `<br>
+`$tableForm->set(1,0, $tTabMessage ) ; // Set tTabMessage object inside object cell  `<br>
+` `<br>
+` `<br>
+`$tableForm->show(); // print tableForm table html and all its content ` <br>
+
+
+### setAfterShow(\<script\>)
+Insert javascript code after table html printed .<br>
+Parameter:<br>
+String with code of javascript. <br>
+**Example:**<br>
+`$table->setAfterShow(" alert('Table html print executed'); ") ;`<br>
+
 
 ### setBeforeShow(\<script\>)
 Insert javascript code before table html show .<br>
