@@ -54,10 +54,36 @@ isBootStrap - Boolean parameter that indicates if bootstrap mode is activated or
 or<br>
 `$table = new T_TABLE(true);`<br>
 
+### getName()
+Return html table name or id.<br>
+**Example:**<br>
+`$tableName = $table->getName();`<br>
+
 ### setBootstrap(\<isBootStrap\>)
 Set bootstrap parameter on for object T_TABLE.<br>
 Parameter:<br>
 isBootStrap - Boolean value. True is bootstrap parameter on. <br>
 **Example:**<br>
-`$nameForm = $TForm->getName();`<br>
+`$table->setBootstrap(true);`<br>
 
+### setName(\<name\>)
+Set html table name and id.<br>
+Parameter:<br>
+name - String value.<br>
+**Example:**<br>
+`$table->setName("tbList");`<br>
+
+### setStrip(\<isStripped\>)
+Set table as strip table for bootstrap mode.<br>
+Parameter:<br>
+isStripped - Boolean value. True is parameter on. <br>
+**Example:**<br>
+`$table->setBootstrap(true);`<br>
+
+### setHover(\<isHover\>)
+Set table as hover table for bootstrap mode.<br>
+Parameter:<br>
+isStripped - Boolean value. True is on. <br>
+**Example:**<br>
+`$table->setHover(true);`<br>
+ 
