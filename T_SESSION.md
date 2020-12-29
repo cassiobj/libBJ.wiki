@@ -10,10 +10,10 @@ $tHTML = T_HTML::getInstance();
 
 
 $tSession = T_SESSION::getInstance();<br>
-$tSessao->validateSession();<br>
-$idUser = $tSessao->getNumKey('idUser');<br>
-$idUserGroup = $tSessao->getNumKey('idUserGroup');<br>
-$title = $tSessao->getKey('title');<br>
+$tSession ->validateSession();<br>
+$idUser = $tSession ->getNumKey('idUser');<br>
+$idUserGroup = $tSession ->getNumKey('idUserGroup');<br>
+$title = $tSession ->getKey('title');<br>
 <br>
 $tHTML->setTitle($title);<br>
 $tHTML->setCharset("UTF-8");<br>
