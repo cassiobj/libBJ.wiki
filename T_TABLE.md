@@ -54,7 +54,20 @@ isBootStrap - Boolean parameter that indicates if bootstrap mode is activated or
 or<br>
 `$table = new T_TABLE(true);`<br>
 
-### clear((\<row\>, \<col\>)
+### cell(\<row\>, \<col\>)
+Return T_COL object (cell object) to manipulate.<br>
+<br>
+Parameter:<br>
+row - Numeric value informing row position (starts at 0)<br>
+col - Numeric value informing colum position (starts at 0)<br>
+<br>
+Return Type: T_COL Object<br>
+<br>
+**Example:**<br>
+`$tableMessage->cell(0,1)->setName('tdMessage'); `<br>
+
+
+### clear(\<row\>, \<col\>)
 Clear data from table cell.<br>
 <br>
 Parameter:<br>
@@ -62,6 +75,14 @@ row - Numeric value informing row position (starts at 0)<br>
 col - Numeric value informing colum position (starts at 0)<br>
 **Example:**<br>
 `$tTabUser->clear(2,1); `<br>
+
+### display()
+Print html table from table object.<br>
+This function does the same as show() method does.<br>
+<br>
+Parameter:<br>
+**Example:**<br>
+`$tTabUser->display(); `<br>
 
 
 ### getAfterShow()
@@ -298,7 +319,7 @@ class - String with css class name. <br>
 `$table->setClassRowNormal('rowWhite');`<br>
 
 
-### setColTextAlign((\<row\>, \<col\>, \<align type\>)
+### setColTextAlign(\<row\>, \<col\>, \<align type\>)
 Sets a cell with specified alignment.<br>
 It will set text-align in style string. Then it can overload the text-align parameter inside a class.<br>
 <br>
@@ -371,3 +392,11 @@ String with height value. <br>
 `$table->setWidth('300px');`<br>
 or
 `$table->setWidth('50%');`<br>
+
+### show()
+Print html table from table object.<br>
+This function does the same as display() method does.<br>
+<br>
+Parameter:<br>
+**Example:**<br>
+`$tTabUser->show(); `<br>
