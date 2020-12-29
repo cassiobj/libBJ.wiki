@@ -28,7 +28,7 @@ $tTabMsg->setCellPadding(0);<br>
 $tTabMsg->setCellSpacing(0);<br>
 $tTabMsg->cell(0,0)->setWidth(450);<br>
 $tTabMsg->set(0,1, "System Login");<br>
-$tTabMsg->cell(0,1)->setClass("loginClass");<br>
+$tTabMsg->setClass("loginTable");<br>
 
 $tForm = new T_FORM("formLogin", "GET");<br>
 $tForm->openForm();<br>
@@ -42,47 +42,22 @@ $tForm->closeForm();<br>
 $tHTML->closeBody();<br>
 $tHTML->endShow();<br>
 ?>
-
+ 
 ## Methods
 
-### _constructor (\<name\>, \<type method\>, \<url\>)
-Constructor parameters to declare T_FORM object.<br>
+### _constructor (\<isBootStrap\>)
+Constructor parameters to declare T_TABLE object.<br>
+Parameters:<br>
+isBootStrap - Boolean parameter that indicates if bootstrap mode is activated or not.Default value is false<br>
 **Example:**<br>
-`$TForm = new T_FORM();`<br>
+`$table = new T_TABLE();`<br>
 or<br>
-`$TForm = new T_FORM("billForm");`<br>
-or<br>
-`$TForm = new T_FORM("billForm", "POST");`<br>
-or <br>
-`$TForm = new T_FORM("billForm", "POST", "billInsert.php");`<br>
+`$table = new T_TABLE(true);`<br>
 
-### getName()
-Return form name.<br>
+### setBootstrap(\<isBootStrap\>)
+Set bootstrap parameter on for object T_TABLE.<br>
+Parameter:<br>
+isBootStrap - Boolean value. True is bootstrap parameter on. <br>
 **Example:**<br>
 `$nameForm = $TForm->getName();`<br>
 
-### setFormAction("\<url\>")
-Set url action of form. It overrides constructor method declaration.<br>
-**Example:**<br>
-`$TForm->setFormAction("test.php");`<br>
-
-### setFormMethodGet()
-Set form method for GET Method. It overrides constructor method declaration.<br>
-**Example:**<br>
-`$TForm->setFormMethodGet();`<br>
-
-### setFormMethodPost()
-Set form method for POST Method. It overrides constructor method declaration.<br>
-**Example:**<br>
-`$TForm->setFormMethodPost();`<br>
-
-
-### setID(<id Form>)
-Set id name form. The method override constructor name declaration.<br>
-**Example:**<br>
-`$TForm->setID("billForm");`<br>
-
-### setName(<nameForm>)
-Set form name. The method override constructor name declaration.<br>
-**Example:**<br>
-`$TForm->setName("billForm");`<br>
