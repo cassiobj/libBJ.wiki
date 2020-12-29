@@ -37,10 +37,10 @@ This is a singleton object and can be called by its instance (that was automatic
 **Example:**<br>
 `$tSession = T_SESSION::getInstance();`<br>
 
-### getName()
-Return form name.<br>
+### setTimeout($seconds)
+Set timeout for session give in seconds.<br>
 **Example:**<br>
-`$nameForm = $TForm->getName();`<br>
+`$tSession->setTimeOut(3600);`<br>
 
 ### setFormAction("\<url\>")
 Set url action of form. It overrides constructor method declaration.<br>
