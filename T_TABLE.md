@@ -170,6 +170,8 @@ Insert content inside cell table object to be converted and printed on real time
 If programmer doenst inform all rows and cols positions, the table object inserts colspan and rowspan parameters automatically when html is printed.<br>
 The content can be an object or data information (string or numeric as example) <br>
 Parameter:<br>
+row - Numeric value informing row position (starts at 0)<br>
+col - Numeric value informing colum position (starts at 0)<br>
 Content. <br>
 **Example:**<br>
 `$txtName = new T_TEXT("txtName", "TEXT", 60); `<br>
@@ -198,6 +200,8 @@ Insert content inside cell header table object to be converted and printed on re
 If programmer doenst inform all rows and cols positions, the table object inserts colspan and rowspan parameters automatically also for TH when html is printed.<br>
 The content can be an object or data information (string or numeric as example) <br>
 Parameter:<br>
+row - Numeric value informing row position (starts at 0)<br>
+col - Numeric value informing colum position (starts at 0)<br>
 Content. <br>
 **Example:**<br>
 `$tTabUser = new T_TABLE(); // create table for show messages via javascript `<br> 
