@@ -54,6 +54,16 @@ isBootStrap - Boolean parameter that indicates if bootstrap mode is activated or
 or<br>
 `$table = new T_TABLE(true);`<br>
 
+### clear((\<row\>, \<col\>)
+Clear data from table cell.<br>
+<br>
+Parameter:<br>
+row - Numeric value informing row position (starts at 0)<br>
+col - Numeric value informing colum position (starts at 0)<br>
+**Example:**<br>
+`$tTabUser->clear(2,1); `<br>
+
+
 ### getAfterShow()
 Return java script code that was inserted in setAfterShow .<br>
 Return Type: String<br>
@@ -193,23 +203,6 @@ or<br>
 ` `<br>
 `$tableForm->show(); // print tableForm table html and all its content ` <br>
 
-
-### setHeader(\<row\>, \<col\>, \<content\> )
-Insert content inside cell header table object to be converted and printed on real time inside html TH cell.<br>
-<br>
-If programmer doenst inform all rows and cols positions, the table object inserts colspan and rowspan parameters automatically also for TH when html is printed.<br>
-The content can be an object or data information (string or numeric as example) <br>
-Parameter:<br>
-row - Numeric value informing row position (starts at 0)<br>
-col - Numeric value informing colum position (starts at 0)<br>
-Content. <br>
-**Example:**<br>
-`$tTabUser = new T_TABLE(); // create table for show messages via javascript `<br> 
-`$tTabUser->setHeader(0,0, 'ID'); `<br>
-`$tTabUser->setHeader(0,1, 'Name'); `<br>
-`$tTabUser->setHeader(0,2, 'Zip Code'); `<br>
-
-
 ### setAfterShow(\<script\>)
 Insert javascript code after table html printed .<br>
 Parameter:<br>
@@ -304,6 +297,35 @@ class - String with css class name. <br>
 **Example:**<br>
 `$table->setClassRowNormal('rowWhite');`<br>
 
+
+### setColTextAlign((\<row\>, \<col\>, \<align type\>)
+Sets a cell with specified alignment.<br>
+It will set text-align in style string. Then it can overload the text-align parameter inside a class.<br>
+<br>
+Parameter:<br>
+row - Numeric value informing row position (starts at 0)<br>
+col - Numeric value informing colum position (starts at 0)<br>
+align type - HTML text-aling Keyword css values (left, right, justified, center, etc ). you also can use non standard values ( -moz-center , inherit)
+**Example:**<br>
+`$tTabUser->set(2,1, "Name: "); `<br>
+`$tTabUser->setColTextAlign(2,1, "right"); `<br>
+
+
+### setHeader(\<row\>, \<col\>, \<content\> )
+Insert content inside cell header table object to be converted and printed on real time inside html TH cell.<br>
+<br>
+If programmer doenst inform all rows and cols positions, the table object inserts colspan and rowspan parameters automatically also for TH when html is printed.<br>
+The content can be an object or data information (string or numeric as example) <br>
+Parameter:<br>
+row - Numeric value informing row position (starts at 0)<br>
+col - Numeric value informing colum position (starts at 0)<br>
+Content. <br>
+**Example:**<br>
+`$tTabUser = new T_TABLE(); // create table for show messages via javascript `<br> 
+`$tTabUser->setHeader(0,0, 'ID'); `<br>
+`$tTabUser->setHeader(0,1, 'Name'); `<br>
+`$tTabUser->setHeader(0,2, 'Zip Code'); `<br>
+
 ### setHeight(\<height\>)
 Set height html param for a html table .<br>
 Parameter:<br>
@@ -313,6 +335,12 @@ String with height value. <br>
 or
 `$table->setHeight('50%');`<br>
 
+### setHover(\<isHover\>)
+Set table as hover table for bootstrap mode.<br>
+Parameter:<br>
+isStripped - Boolean value. True is on. <br>
+**Example:**<br>
+`$table->setHover(true);`<br>
 
 ### setID(\<nameID\>)
 Set html table id.<br>
@@ -334,13 +362,6 @@ Parameter:<br>
 isStripped - Boolean value. True is parameter on. <br>
 **Example:**<br>
 `$table->setBootstrap(true);`<br>
-
-### setHover(\<isHover\>)
-Set table as hover table for bootstrap mode.<br>
-Parameter:<br>
-isStripped - Boolean value. True is on. <br>
-**Example:**<br>
-`$table->setHover(true);`<br>
 
 ### setWidth(\<width\>)
 Set width html param for a html table .<br>
