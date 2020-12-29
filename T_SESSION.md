@@ -37,7 +37,7 @@ This is a singleton object and can be called by its instance (that was automatic
 **Example:**<br>
 `$tSession = T_SESSION::getInstance();`<br>
 
-### setTimeout(<seconds>)
+### setTimeout(\<seconds\>)
 Set timeout for session give in seconds.<br>
 **Example:**<br>
 `$tSession->setTimeOut(3600);`<br>
@@ -47,12 +47,12 @@ Return $_SESSION variable array .<br>
 **Example:**<br>
 `$session = $tSession->getSession();`<br>
 
-### setKey(<key>, <value>)
+### setKey(\<key\>, \<value\>)
 set key inside $_SESSION variable.<br>
 **Example:**<br>
 `$session->setKey('idUser', $idUser);`<br>
 
-### getKey(<key>)
+### getKey(\<key\>)
 Return key value inside $_SESSION variable.<br>
 Return \'\' if empty.<br>
 **Example:**<br>
