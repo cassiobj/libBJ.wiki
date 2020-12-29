@@ -59,6 +59,13 @@ Return html table name or id.<br>
 **Example:**<br>
 `$tableName = $table->getName();`<br>
 
+### setBackgroundColor(\<color\>)
+Set background color of html table.<br>
+Parameter:<br>
+Color - string with hex value color or html macro color codes.<br>
+**Example:**<br>
+`$table->setBackgroundColor(\<color\>);`<br>
+
 ### setBootstrap(\<isBootStrap\>)
 Set bootstrap parameter on for object T_TABLE.<br>
 Parameter:<br>
@@ -79,6 +86,12 @@ Parameter:<br>
 class - String with css class name. <br>
 **Example:**<br>
 `$table->setClassHeader('headerList');`<br>
+
+### getBackgroundColor()
+Get background color of html table.<br>
+Return Type: string with hex value color or html macro color codes.<br>
+**Example:**<br>
+`$table->setBackgroundColor(\<color\>);`<br>
 
 ### getClassHeader()
 Return table header class(css).<br>
@@ -110,12 +123,38 @@ Return Type: String
 **Example:**<br>
 `$tableClass = $table->getClassRowAlternate();`<br>
 
+### getColor()
+Return table color.<br>
+Return Type: <br>
+String with hex value color or html macro color codes. <br>
+**Example:**<br>
+`$color = $table->getColor();`<br>
+
+### getHeight()
+Return html table height.<br>
+Return Type: String with height value (the same value that you set)
+**Example:**<br>
+`$tableHeight= $table->getHeight();`<br>
+
+
+
 ### getID()
 Return html table ID.<br>
 Return Type: String
 **Example:**<br>
 `$tableID = $table->getID();`<br>
 
+
+	
+
+### setColor(\<color\>)
+Set color for a table .<br>
+Parameter:<br>
+String with hex value color or html macro color codes. <br>
+**Example:**<br>
+`$table->setColor('RED');`<br>
+or
+`$table->setColor('#00FF00');`<br>
 
 ### setClassRowAlternate(\<class\>)
 Set row table class(css) for a line in alternate row style .<br>
@@ -130,6 +169,16 @@ Parameter:<br>
 class - String with css class name. <br>
 **Example:**<br>
 `$table->setClassRowNormal('rowWhite');`<br>
+
+### setHeight(\<height\>)
+Set height html param for a html table .<br>
+Parameter:<br>
+String with height value. <br>
+**Example:**<br>
+`$table->setHeight('300px');`<br>
+or
+`$table->setHeight('50%');`<br>
+
 
 ### setID(\<nameID\>)
 Set html table id.<br>
@@ -158,4 +207,3 @@ Parameter:<br>
 isStripped - Boolean value. True is on. <br>
 **Example:**<br>
 `$table->setHover(true);`<br>
-
