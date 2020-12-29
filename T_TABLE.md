@@ -54,10 +54,101 @@ isBootStrap - Boolean parameter that indicates if bootstrap mode is activated or
 or<br>
 `$table = new T_TABLE(true);`<br>
 
+
+
 ### getName()
-Return html table name or id.<br>
+Return html table name and id.<br>
+Return Type:<br>
+String with table name and id.<br>
 **Example:**<br>
 `$tableName = $table->getName();`<br>
+
+
+### getBackgroundColor()
+Get background color of html table.<br>
+Return Type:<br>
+String with hex value color or html macro color codes.<br>
+**Example:**<br>
+`$table->setBackgroundColor(\<color\>);`<br>
+
+### getBorder()
+Return border line size html param for a html table.<br>
+Return Type:<br>
+String with table border value (the same value that you set)<br>
+**Example:**<br>
+`$sizeBorder= $table->getBorder();`<br>
+
+### getCellSpacing()
+Return cell spacing size of HTML table.<br>
+Return Type: String<br>
+String value with cell spacing size of HTML table. (the same that you set) <br>
+**Example:**<br>
+`$cellSpacing = $table->getCellSpacing();`<br>
+
+
+### getClassHeader()
+Return table header class(css).<br>
+Return Type:<br>
+String with class header name.<br>
+**Example:**<br>
+`$headerClass = $table->getClassHeader();`<br>
+
+### getClass()
+Return table class(css).<br>
+Return Type:<br>
+String with class name.<br>
+**Example:**<br>
+`$tableClass = $table->getClass();`<br>
+
+### getClassHeader()
+Return table header class(css).<br>
+Return Type:<br>
+String with class header name.<br>
+**Example:**<br>
+`$tableClass = $table->getClassHeader();`<br>
+
+### getClassRowNormal()
+Return table a alternate normal row class(css).<br>
+Return Type:<br>
+String with alternate normal row class name.<br>
+**Example:**<br>
+`$tableClass = $table->getClassRowNormal();`<br>
+
+### getClassRowAlternate()
+Return table another alternate normal row class(css).<br>
+Return Type:<br>
+String with another alternate normal row class name.<br>
+**Example:**<br>
+`$tableClass = $table->getClassRowAlternate();`<br>
+
+### getColor()
+Return table color.<br>
+Return Type: String<br>
+String with hex value color or html macro color codes. <br>
+**Example:**<br>
+`$color = $table->getColor();`<br>
+
+### getHeight()
+Return html table height.<br>
+Return Type: String<br>
+String with height value (the same value that you set)<br>
+**Example:**<br>
+`$tableHeight= $table->getHeight();`<br>
+
+### getID()
+Return html table ID.<br>
+Return Type: String<br>
+String with html table id.<br>
+**Example:**<br>
+`$tableID = $table->getID();`<br>
+
+### getWidth()
+Return html table width.<br>
+Return Type: String <br>
+String with widthvalue (the same value that you set)<br>
+**Example:**<br>
+`$tableHeight= $table->getWidth();`<br>
+
 
 ### setBackgroundColor(\<color\>)
 Set background color of html table.<br>
@@ -66,71 +157,27 @@ Color - string with hex value color or html macro color codes.<br>
 **Example:**<br>
 `$table->setBackgroundColor(\<color\>);`<br>
 
-
-### getBackgroundColor()
-Get background color of html table.<br>
-Return Type: string with hex value color or html macro color codes.<br>
-**Example:**<br>
-`$table->setBackgroundColor(\<color\>);`<br>
-
-### getClassHeader()
-Return table header class(css).<br>
-Return Type: String
-**Example:**<br>
-`$headerClass = $table->getClassHeader();`<br>
-
-### getClass()
-Return table class(css).<br>
-Return Type: String
-**Example:**<br>
-`$tableClass = $table->getClass();`<br>
-
-### getClassHeader()
-Return table header class(css).<br>
-Return Type: String
-**Example:**<br>
-`$tableClass = $table->getClassHeader();`<br>
-
-### getClassRowNormal()
-Return table a alternate normal row class(css).<br>
-Return Type: String
-**Example:**<br>
-`$tableClass = $table->getClassRowNormal();`<br>
-
-### getClassRowAlternate()
-Return table another alternate normal row class(css).<br>
-Return Type: String
-**Example:**<br>
-`$tableClass = $table->getClassRowAlternate();`<br>
-
-### getColor()
-Return table color.<br>
-Return Type: <br>
-String with hex value color or html macro color codes. <br>
-**Example:**<br>
-`$color = $table->getColor();`<br>
-
-### getHeight()
-Return html table height.<br>
-Return Type: String with height value (the same value that you set)
-**Example:**<br>
-`$tableHeight= $table->getHeight();`<br>
-
-
-
-### getID()
-Return html table ID.<br>
-Return Type: String
-**Example:**<br>
-`$tableID = $table->getID();`<br>
-
-
 ### setBootstrap(\<isBootStrap\>)
 Set bootstrap parameter on for object T_TABLE.<br>
 Parameter:<br>
 isBootStrap - Boolean value. True is bootstrap parameter on. <br>
 **Example:**<br>
 `$table->setBootstrap(true);`<br>
+
+### setBorder(\<value\>)
+Set border line size html param for a html table .<br>
+Parameter:<br>
+String with size line value. <br>
+**Example:**<br>
+`$table->setBorder('1px');`<br>
+
+### setCellSpacing(\<value\>)
+Set cell spacing size value of HTML table .<br>
+Parameter:<br>
+String with cell spacing size of HTMML table. <br>
+**Example:**<br>
+`$table->setCellSpacing('1px');`<br>
+
 
 ### setClass(\<class\>)
 Set table class(css).<br>
@@ -146,7 +193,6 @@ class - String with css class name. <br>
 **Example:**<br>
 `$table->setClassHeader('headerList');`<br>
 
-	
 
 ### setColor(\<color\>)
 Set color for a table .<br>
@@ -208,3 +254,12 @@ Parameter:<br>
 isStripped - Boolean value. True is on. <br>
 **Example:**<br>
 `$table->setHover(true);`<br>
+
+### setWidth(\<width\>)
+Set width html param for a html table .<br>
+Parameter:<br>
+String with height value. <br>
+**Example:**<br>
+`$table->setWidth('300px');`<br>
+or
+`$table->setWidth('50%');`<br>
