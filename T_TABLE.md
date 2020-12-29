@@ -66,26 +66,6 @@ Color - string with hex value color or html macro color codes.<br>
 **Example:**<br>
 `$table->setBackgroundColor(\<color\>);`<br>
 
-### setBootstrap(\<isBootStrap\>)
-Set bootstrap parameter on for object T_TABLE.<br>
-Parameter:<br>
-isBootStrap - Boolean value. True is bootstrap parameter on. <br>
-**Example:**<br>
-`$table->setBootstrap(true);`<br>
-
-### setClass(\<class\>)
-Set table class(css).<br>
-Parameter:<br>
-class - String with css class name. <br>
-**Example:**<br>
-`$table->setClass('mainTable');`<br>
-
-### setClassHeader(\<class\>)
-Set table header class(css).<br>
-Parameter:<br>
-class - String with css class name. <br>
-**Example:**<br>
-`$table->setClassHeader('headerList');`<br>
 
 ### getBackgroundColor()
 Get background color of html table.<br>
@@ -144,6 +124,27 @@ Return Type: String
 **Example:**<br>
 `$tableID = $table->getID();`<br>
 
+
+### setBootstrap(\<isBootStrap\>)
+Set bootstrap parameter on for object T_TABLE.<br>
+Parameter:<br>
+isBootStrap - Boolean value. True is bootstrap parameter on. <br>
+**Example:**<br>
+`$table->setBootstrap(true);`<br>
+
+### setClass(\<class\>)
+Set table class(css).<br>
+Parameter:<br>
+class - String with css class name. <br>
+**Example:**<br>
+`$table->setClass('mainTable');`<br>
+
+### setClassHeader(\<class\>)
+Set table header class(css).<br>
+Parameter:<br>
+class - String with css class name. <br>
+**Example:**<br>
+`$table->setClassHeader('headerList');`<br>
 
 	
 
