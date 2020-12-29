@@ -19,9 +19,8 @@ $tHTML->initShow();<br>
 $tHTML->showHead();<br>
 $tHTML->openBody();<br>
 
-$tForm = new T_FORM("formLogin", "GET");<br>
-$tForm->openForm();<br>
-<br>
+
+
 $tTabMsg = new T_TABLE();<br>
 $tTabMsg->setWidth(850);<br>
 $tTabMsg->setBorder(0);<br>
@@ -30,6 +29,11 @@ $tTabMsg->setCellSpacing(0);<br>
 $tTabMsg->cell(0,0)->setWidth(450);<br>
 $tTabMsg->set(0,1, "System Login");<br>
 $tTabMsg->cell(0,1)->setClass("loginClass");<br>
+
+$tForm = new T_FORM("formLogin", "GET");<br>
+$tForm->openForm();<br>
+<br>
+$tTabMsg->show(); // Doenst matter where you create table. every element showed inside open form period will be inside html element form.<br>
 <br>
 <br>
 $tForm->closeForm();<br>
