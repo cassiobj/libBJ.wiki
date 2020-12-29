@@ -59,14 +59,14 @@ Return \'\' if empty.<br>
 `$idUser = $session->getKey('idUser');`<br>
 
 
-### getNumKey(<key>)
+### getNumKey(\<key\>)
 Return key numeric value inside $_SESSION variable.<br>
 If is empty or unseted will return 0.<br>
 **Example:**<br>
 `$idUser = $session->getNumKey('idUser');`<br>
 
 
-### hasKey(<key>)
+### hasKey(\<key\>)
 Check if key exists or not.<br>
 Return true or false.<br>
 **Example:**<br>
@@ -75,7 +75,7 @@ Return true or false.<br>
 `      $message = 'Wellcome user ' . $userName  `<br>
 `}`<br>
 
-### deleteKey(<key>)
+### deleteKey(\<key\>)
 Delete element of $_SESSION array.<br>
 **Example:**<br>
 `$session->deleteKey('idUser');`<br>
