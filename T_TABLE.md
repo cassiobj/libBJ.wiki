@@ -66,6 +66,78 @@ isBootStrap - Boolean value. True is bootstrap parameter on. <br>
 **Example:**<br>
 `$table->setBootstrap(true);`<br>
 
+### setClass(\<class\>)
+Set table class(css).<br>
+Parameter:<br>
+class - String with css class name. <br>
+**Example:**<br>
+`$table->setClass('mainTable');`<br>
+
+### setClassHeader(\<class\>)
+Set table header class(css).<br>
+Parameter:<br>
+class - String with css class name. <br>
+**Example:**<br>
+`$table->setClassHeader('headerList');`<br>
+
+### getClassHeader()
+Return table header class(css).<br>
+Return Type: String
+**Example:**<br>
+`$headerClass = $table->getClassHeader();`<br>
+
+### getClass()
+Return table class(css).<br>
+Return Type: String
+**Example:**<br>
+`$tableClass = $table->getClass();`<br>
+
+### getClassHeader()
+Return table header class(css).<br>
+Return Type: String
+**Example:**<br>
+`$tableClass = $table->getClassHeader();`<br>
+
+### getClassRowNormal()
+Return table a alternate normal row class(css).<br>
+Return Type: String
+**Example:**<br>
+`$tableClass = $table->getClassRowNormal();`<br>
+
+### getClassRowAlternate()
+Return table another alternate normal row class(css).<br>
+Return Type: String
+**Example:**<br>
+`$tableClass = $table->getClassRowAlternate();`<br>
+
+### getID()
+Return html table ID.<br>
+Return Type: String
+**Example:**<br>
+`$tableID = $table->getID();`<br>
+
+
+### setClassRowAlternate(\<class\>)
+Set row table class(css) for a line in alternate row style .<br>
+Parameter:<br>
+class - String with css class name. <br>
+**Example:**<br>
+`$table->setClassRowNormal('rowDark');`<br>
+
+### setClassRowNormal(\<class\>)
+Set row table class(css) for a line in alternate row style .<br>
+Parameter:<br>
+class - String with css class name. <br>
+**Example:**<br>
+`$table->setClassRowNormal('rowWhite');`<br>
+
+### setID(\<nameID\>)
+Set html table id.<br>
+Parameter:<br>
+nameID - String value. <br>
+**Example:**<br>
+`$table->setID('mainTable');`<br>
+
 ### setName(\<name\>)
 Set html table name and id.<br>
 Parameter:<br>
@@ -86,4 +158,4 @@ Parameter:<br>
 isStripped - Boolean value. True is on. <br>
 **Example:**<br>
 `$table->setHover(true);`<br>
- 
+
