@@ -42,26 +42,38 @@ Set timeout for session give in seconds.<br>
 **Example:**<br>
 `$tSession->setTimeOut(3600);`<br>
 
-### setFormAction("\<url\>")
-Set url action of form. It overrides constructor method declaration.<br>
+### getSession()
+Return $_SESSION variable array .<br>
 **Example:**<br>
-`$TForm->setFormAction("test.php");`<br>
+`$session = $tSession->getSession();`<br>
 
-### setFormMethodGet()
-Set form method for GET Method. It overrides constructor method declaration.<br>
+### setKey($key, $value)
+set key inside $_SESSION variable.<br>
 **Example:**<br>
-`$TForm->setFormMethodGet();`<br>
+`$session->setKey('idUser', $idUser);`<br>
 
-### setFormMethodPost()
-Set form method for POST Method. It overrides constructor method declaration.<br>
+### getKey($key)
+Return key value inside $_SESSION variable.<br>
+Return \'\' if empty.<br>
 **Example:**<br>
-`$TForm->setFormMethodPost();`<br>
+`$idUser = $session->getKey('idUser');`<br>
 
 
-### setID(<id Form>)
-Set id name form. The method override constructor name declaration.<br>
+### getNumKey($key)
+Return key numeric value inside $_SESSION variable.<br>
+If is empty or unseted will return 0.<br>
 **Example:**<br>
-`$TForm->setID("billForm");`<br>
+`$idUser = $session->getNumKey('idUser');`<br>
+
+
+### hasKey($key)
+Check if key exists or not.<br>
+Return true or false.<br>
+**Example:**<br>
+`if ($session->hasKey('idUser))`<br>
+`{`<br>
+`$message = 'Wellcome user ' . $userName  `<br>
+`}`<br>
 
 ### setName(<nameForm>)
 Set form name. The method override constructor name declaration.<br>
