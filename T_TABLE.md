@@ -54,6 +54,12 @@ isBootStrap - Boolean parameter that indicates if bootstrap mode is activated or
 or<br>
 `$table = new T_TABLE(true);`<br>
 
+### getBeforeShow()
+Return java script code that was inserted in setBeforeShow .<br>
+Return Type: String<br>
+String with javascript code.<br>
+**Example:**<br>
+`$script = $table->getBeforeShow();`<br>
 
 
 ### getName()
@@ -148,6 +154,25 @@ Return Type: String <br>
 String with widthvalue (the same value that you set)<br>
 **Example:**<br>
 `$tableHeight= $table->getWidth();`<br>
+
+### setBeforeShow(\<script\>)
+Insert javascript code before table html show .<br>
+Parameter:<br>
+String with code of javascript. <br>
+**Example:**<br>
+`$script=<<<EOT`<br>
+`var today_date= new Date()`<br>
+`var month=today_date.getMonth()`<br>
+`var today=today_date.getDate()`<br>
+`var year=today_date.getFullYear()`<br>
+``<br>
+`var months = new Array("Jan", "Feb", "Mar", "Apr", "May", "Jun","Jul", "Aug", "Sep", "Oct", "Nov", "Dec");`<br>
+``<br>
+``<br>
+`alert(months[month] + " " + today +  "st, " + year);`<br>
+`EOT;`<br>
+``<br>
+`$table->setBeforeShow(" alert('Table will be showed'); ");`<br>
 
 
 ### setBackgroundColor(\<color\>)
