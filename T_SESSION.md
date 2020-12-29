@@ -32,16 +32,10 @@ $tHTML->openBody();<br>
 
 ## Methods
 
-### _constructor (\<name\>, \<type method\>, \<url\>)
-Constructor parameters to declare T_FORM object.<br>
+### ::getInstance()
+This is a singleton object and can be called by its instance (that was automaticaly created when the lib is executed).<br>
 **Example:**<br>
-`$TForm = new T_FORM();`<br>
-or<br>
-`$TForm = new T_FORM("billForm");`<br>
-or<br>
-`$TForm = new T_FORM("billForm", "POST");`<br>
-or <br>
-`$TForm = new T_FORM("billForm", "POST", "billInsert.php");`<br>
+`$tSession = T_SESSION::getInstance();`<br>
 
 ### getName()
 Return form name.<br>
