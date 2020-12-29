@@ -165,12 +165,14 @@ String with code of javascript. <br>
 `var month=today_date.getMonth()`<br>
 `var today=today_date.getDate()`<br>
 `var year=today_date.getFullYear()`<br>
+` `<br>
 `var months = new Array("Jan", "Feb", "Mar", "Apr", "May", "Jun","Jul", "Aug", "Sep", "Oct", "Nov", "Dec");`<br>
+` `<br>
+` `<br>
 `alert(months[month] + " " + today +  "st, " + year);`<br>
 `EOT;`<br>
 ` `<br>
-`$table->setBeforeShow(" alert('Table will be showed'); ");`<br>
-
+`$table->setBeforeShow($script);`<br>
 
 ### setBackgroundColor(\<color\>)
 Set background color of html table.<br>
