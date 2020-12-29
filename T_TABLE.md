@@ -160,7 +160,7 @@ Insert javascript code before table html show .<br>
 Parameter:<br>
 String with code of javascript. <br>
 **Example:**<br>
-`$script=\<\<\<EOT`<br>
+`$script=<<<EOT`<br>
 `var today_date= new Date()`<br>
 `var month=today_date.getMonth()`<br>
 `var today=today_date.getDate()`<br>
@@ -168,7 +168,7 @@ String with code of javascript. <br>
 `var months = new Array("Jan", "Feb", "Mar", "Apr", "May", "Jun","Jul", "Aug", "Sep", "Oct", "Nov", "Dec");`<br>
 `alert(months[month] + " " + today +  "st, " + year);`<br>
 `EOT;`<br>
-``<br>
+` `<br>
 `$table->setBeforeShow(" alert('Table will be showed'); ");`<br>
 
 
