@@ -163,7 +163,7 @@ String with code of javascript. <br>
 `alert(months[month] + " " + today +  "st, " + year);`<br>
 `EOT;`<br>
 ` `<br>
-`$table->cell($line, 2)->setBeforeShow($script);`<br>
+`$table->cell($line, 2)->setFunctionOnClick($script);`<br>
 
 ### setHeader(\<value\>)
 Set col into a Header Row .<br>
