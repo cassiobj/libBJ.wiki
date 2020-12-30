@@ -12,6 +12,13 @@ $tCol->setWidth(450);<br>
 Constructor T_COL object.<br>
 Every cell is created automatically by T_TABLE set methods.
 
+### clear()
+Clear data from table cell.<br>
+<br>
+Parameter:<br>
+**Example:**<br>
+`$tTabUser->set(2,1)->clear(); `<br>
+
 ### getBackgroundColor()
 Get background color of html cell table.<br>
 Return Type:<br>
