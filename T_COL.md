@@ -33,6 +33,13 @@ String with hex value color or html macro color codes. <br>
 **Example:**<br>
 `$color = $table->cell(0,0)->getColor();`<br>
 
+### getColSpan()
+Return html cell table colspan parameter.<br>
+Return Type: String <br>
+String with colspan table cell parameter (the same value that you set)<br>
+**Example:**<br>
+`$colspan = $table->cell(0,0)->getColSpan();`<br>
+
 ### getHeader()
 Return if T_COL cell is a html table header cell or not.<br>
 Return Type: Boolean<br>
@@ -61,6 +68,27 @@ String with cell name.<br>
 **Example:**<br>
 `$nameCell = $table->cell(0,2)->getName;`<br>
 
+### getWidth()
+Return html cell table width.<br>
+Return Type: String <br>
+String with width value (the same value that you set)<br>
+**Example:**<br>
+`$width = $table->cell(0,0)->getWidth();`<br>
+
+### getTextAlign()
+Return html cell table text-align style parameter.<br>
+Return Type: String <br>
+String with HTML text-aling Keyword css value
+**Example:**<br>
+`$alignment = $table->cell(0,0)->getTextAlign();`<br>
+
+### getVerticalAlign()
+Return html cell table vertical-align style parameter.<br>
+Return Type: String <br>
+String with HTML vertical-align Keyword css value
+**Example:**<br>
+`$alignment = $table->cell(0,0)->getVerticalAlign();`<br>
+
 ### setBackgroundColor(\<color\>)
 Set background color of html cell table.<br>
 Parameter:<br>
@@ -83,6 +111,13 @@ String with hex value color or html macro color codes. <br>
 `$table->cell(0,0)->setColor('RED');`<br>
 or
 `$table->cell(0,0)->setColor('#00FF00');`<br>
+
+### setColSpan(\<width\>)
+Set html param for a specified html cell table colspan.<br>
+Parameter:Numeric<br>
+Integer number with colspan number. <br>
+**Example:**<br>
+`$table->cell(0,0)->setColSpan(2);`<br>
 
 ### setCursor(\<cursor\>)
 Set cursor style for a html cell (work as hint message).<br>
@@ -120,3 +155,37 @@ Parameter: String<br>
 String with cell name.<br>
 **Example:**<br>
 `$table->cell(0,0)->setName("tdCol0");`<br>
+
+### setTextAlign(\<align type\>)
+Sets a cell table with specified alignment.<br>
+It will set text-align in style string. Then it can overload the text-align parameter inside a class.<br>
+<br>
+Parameter:<br>
+align type - HTML text-aling Keyword css values (left, right, justified, center, etc ). you also can use non standard values ( -moz-center , inherit)
+**Example:**<br>
+`$tTabUser->cell(0,0)->setTextAlign("middle"); `<br>
+
+### setTitle(\<title\>)
+Set title for a html cell table (hint message).<br>
+Parameter:<br>
+String with title message. <br>
+**Example:**<br>
+`$table->cell(0,0)->setTitle('User Information');`<br>
+
+### setVerticalAlign(\<align type\>)
+Sets a cell table with specified alignment.<br>
+It will set text-align in style string. Then it can overload the text-align parameter inside a class.<br>
+<br>
+Parameter:<br>
+align type - HTML vertical-align Keyword css values (left, right, justified, center, etc ).
+**Example:**<br>
+`$tTabUser->cell(0,0)->setVerticalAlign("center"); `<br>
+
+### setWidth(\<width\>)
+Set width html param for a html cell table .<br>
+Parameter:<br>
+String with width value. <br>
+**Example:**<br>
+`$table->cell(0,0)->setWidth('300px');`<br>
+or
+`$table->cell(0,0)->setWidth('50%');`<br>
