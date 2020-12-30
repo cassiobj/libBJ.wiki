@@ -26,6 +26,7 @@ $tTabMsg->setWidth(850);<br>
 $tTabMsg->setBorder(0);<br>
 $tTabMsg->setCellPadding(0);<br>
 $tTabMsg->setCellSpacing(0);<br>
+$tTabMsg->set(0,0,"");<br>
 $tTabMsg->cell(0,0)->setWidth(450);<br>
 $tTabMsg->set(0,1, "System Login");<br>
 $tTabMsg->setClass("loginTable");<br>
