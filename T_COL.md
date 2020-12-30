@@ -40,6 +40,13 @@ Return true if T_COL is a header cell.<br>
 **Example:**<br>
 `$isHeader = $table->cell(0,2)->getHeader;`<br>
 
+### getHeight()
+Return html cell table height.<br>
+Return Type: String<br>
+String with height value (the same value that you set)<br>
+**Example:**<br>
+`$height= $table->cell(0,0)->getHeight();`<br>
+
 ### getID()
 Return html cell table ID.<br>
 Return Type: String<br>
@@ -90,6 +97,15 @@ Parameter:<br>
 Boolean value. True sets col as header.<br>
 **Example:**<br>
 `$table->cell(0,2)->setHeader(true);`<br>
+
+### setHeight(\<height\>)
+Set height for a html cell table .<br>
+Parameter:<br>
+String with height value. <br>
+**Example:**<br>
+`$table->cell(0,0)->setHeight('300px');`<br>
+or
+`$table->cell(0,0)->setHeight('50%');`<br>
 
 ### setID(\<nameID\>)
 Set html cell table id.<br>
