@@ -193,7 +193,7 @@ Return html table width.<br>
 Return Type: String <br>
 String with widthvalue (the same value that you set)<br>
 **Example:**<br>
-`$tableHeight= $table->getWidth();`<br>
+`$tableWidth= $table->getWidth();`<br>
 
 ### set(\<row\>, \<col\>, \<content\> )
 Insert content inside cell table object to be converted and printed on real time inside html TD cell.<br>
@@ -387,7 +387,7 @@ isStripped - Boolean value. True is parameter on. <br>
 ### setWidth(\<width\>)
 Set width html param for a html table .<br>
 Parameter:<br>
-String with height value. <br>
+String with width value. <br>
 **Example:**<br>
 `$table->setWidth('300px');`<br>
 or
