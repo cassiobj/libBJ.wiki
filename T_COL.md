@@ -17,7 +17,7 @@ Get background color of html cell table.<br>
 Return Type:<br>
 String with hex value color or html macro color codes.<br>
 **Example:**<br>
-`$table->setBackgroundColor(\<color\>);`<br>
+`$color = $table->cell(0,0)->getBackgroundColor();`<br>
 
 ### getClass()
 Return cell table class(css) name .<br>
