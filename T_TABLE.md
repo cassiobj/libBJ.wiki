@@ -115,7 +115,7 @@ Get background color of html table.<br>
 Return Type:<br>
 String with hex value color or html macro color codes.<br>
 **Example:**<br>
-`$table->setBackgroundColor(\<color\>);`<br>
+`$color=$table->getBackgroundColor();`<br>
 
 ### getBorder()
 Return border line size html param for a html table.<br>
@@ -256,7 +256,7 @@ Set background color of html table.<br>
 Parameter:<br>
 Color - string with hex value color or html macro color codes.<br>
 **Example:**<br>
-`$table->setBackgroundColor(\<color\>);`<br>
+`$table->setBackgroundColor("BLUE");`<br>
 
 ### setBootstrap(\<isBootStrap\>)
 Set bootstrap parameter on for object T_TABLE.<br>
