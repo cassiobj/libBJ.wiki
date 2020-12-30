@@ -70,7 +70,7 @@ String with name button value.<br>
 `$name = $btOK->getName();`<br>
 
 ### getTextAlign()
-Return html cell button text-align style parameter.<br>
+Return html button text-align style parameter.<br>
 Return Type: String <br>
 String with HTML text-aling Keyword css value
 **Example:**<br>
@@ -84,7 +84,7 @@ String with widthvalue (the same value that you set)<br>
 `$width= $btCancel->getWidth();`<br>
 
 ### setBackgroundColor(\<color\>)
-Set background color of html table.<br>
+Set background color of html button.<br>
 Parameter:<br>
 Color - string with hex value color or html macro color codes.<br>
 **Example:**<br>
@@ -114,6 +114,8 @@ boolean - true for sisable, false for enable.<br>
 **Example:**<br>
 `$btOK->setDisable(true); `<br>
 
+
+
 ### setFunctionOnClick(\<script\>)
 Set javascript code for on click event on a button.<br>
 Parameter:<br>
@@ -141,17 +143,17 @@ String with height value. <br>
 **Example:**<br>
 `$btOk->setHeight('30px');`<br>
 
-
 ### setID(\<nameID\>)
 Set html button id.<br>
 Parameter:<br>
 nameID - String value. <br>
 **Example:**<br>
 `$btOK->setID('btOK');`<br>
- 
-### setName()
+
+### setName(\<name\>)
 Sets name and ID for a button.<br>
 Parameter:<br>
+Name - String with name.<br> 
 **Example:**<br>
 `$tBtBack=new T_BUTTON("btBack", "Back");`<br>
 `$tBtBack->setName("btBackHistory"); // re-setting name `<br>
