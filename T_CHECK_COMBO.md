@@ -2,14 +2,14 @@
 Object to create combo(select html) with checkbox options.
 
 ## Basic Example:
-$comboFilter = new T_CHECK_COMBO();
-$comboFilter->setName("comboFilter");
-$comboFilter->addTitle("Type");
-$comboFilter->addOption("Type", "1", "Circle");
-$comboFilter->addOption("Type", "2", "Square");
-$comboFilter->addTitle("Color");
-$comboFilter->addOption("Color", "GREEN", "Green Color");
-$comboFilter->addOption("Color", "RED", "Red Color");
+$comboFilter = new T_CHECK_COMBO();<br>
+$comboFilter->setName("comboFilter");<br>
+$comboFilter->addTitle("Type");<br>
+$comboFilter->addOption("Type", "1", "Circle");<br>
+$comboFilter->addOption("Type", "2", "Square");<br>
+$comboFilter->addTitle("Color");<br>
+$comboFilter->addOption("Color", "GREEN", "Green Color");<br>
+$comboFilter->addOption("Color", "RED", "Red Color");<br>
 
 $comboFilter->show();
 
@@ -19,7 +19,7 @@ $comboFilter->show();
 Constructor T_COL object.<br>
 Every cell is created automatically by T_TABLE set methods.
 Parameter:<br>
-none
+none<br>
 **Example:**<br>
 `$comboFilter=new T_CHECK_COMBO(); `<br>
 
