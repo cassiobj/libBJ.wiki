@@ -232,6 +232,12 @@ String with code of javascript. <br>
 **Example:**<br>
 `$table->setAfterShow(" alert('Table html print executed'); ") ;`<br>
 
+### setBackgroundColor(\<color\>)
+Set background color of html table.<br>
+Parameter:<br>
+Color - string with hex value color or html macro color codes.<br>
+**Example:**<br>
+`$table->setBackgroundColor("BLUE");`<br>
 
 ### setBeforeShow(\<script\>)
 Insert javascript code before table html show .<br>
@@ -251,13 +257,6 @@ String with code of javascript. <br>
 `EOT;`<br>
 ` `<br>
 `$table->setBeforeShow($script);`<br>
-
-### setBackgroundColor(\<color\>)
-Set background color of html table.<br>
-Parameter:<br>
-Color - string with hex value color or html macro color codes.<br>
-**Example:**<br>
-`$table->setBackgroundColor("BLUE");`<br>
 
 ### setBootstrap(\<isBootStrap\>)
 Set bootstrap parameter on for object T_TABLE.<br>
