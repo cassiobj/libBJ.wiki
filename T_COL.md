@@ -26,6 +26,13 @@ String with class name.<br>
 **Example:**<br>
 `$tableClass = $table->getClass();`<br>
 
+### getColor()
+Return cell table color.<br>
+Return Type: String<br>
+String with hex value color or html macro color codes. <br>
+**Example:**<br>
+`$color = $table->cell(0,0)->getColor();`<br>
+
 ### getHeader()
 Return if T_COL cell is a html table header cell or not.<br>
 Return Type: Boolean<br>
@@ -61,6 +68,14 @@ class - String with css class name. <br>
 **Example:**<br>
 `$table->cell(0,0)->setClass('headerClass');`<br>
 
+### setColor(\<color\>)
+Set color for a cell table .<br>
+Parameter:<br>
+String with hex value color or html macro color codes. <br>
+**Example:**<br>
+`$table->cell(0,0)->setColor('RED');`<br>
+or
+`$table->cell(0,0)->setColor('#00FF00');`<br>
 
 ### setCursor(\<cursor\>)
 Set cursor style for a html cell (work as hint message).<br>
