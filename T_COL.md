@@ -12,6 +12,13 @@ $tCol->setWidth(450);<br>
 Constructor T_COL object.<br>
 Every cell is created automatically by T_TABLE set methods.
 
+### getBackgroundColor()
+Get background color of html cell table.<br>
+Return Type:<br>
+String with hex value color or html macro color codes.<br>
+**Example:**<br>
+`$table->setBackgroundColor(\<color\>);`<br>
+
 ### getClass()
 Return cell table class(css) name .<br>
 Return Type:<br>
@@ -26,12 +33,26 @@ Return true if T_COL is a header cell.<br>
 **Example:**<br>
 `$isHeader = $table->cell(0,2)->getHeader;`<br>
 
+### getID()
+Return html cell table ID.<br>
+Return Type: String<br>
+String with html cell table id.<br>
+**Example:**<br>
+`$cellID = $table->cell(10,0)->getID();`<br>
+
 ### getName()
 Return the name of cell table set before.<br>
 Return Type: String<br>
 String with cell name.<br>
 **Example:**<br>
 `$nameCell = $table->cell(0,2)->getName;`<br>
+
+### setBackgroundColor(\<color\>)
+Set background color of html cell table.<br>
+Parameter:<br>
+Color - string with hex value color or html macro color codes.<br>
+**Example:**<br>
+`$color=$table->cell(0,0)->getBackgroundColor();`<br>
 
 ### setClass(\<class\>)
 Set cell table class(css) name.<br>
@@ -54,6 +75,13 @@ Parameter:<br>
 Boolean value. True sets col as header.<br>
 **Example:**<br>
 `$table->cell(0,2)->setHeader(true);`<br>
+
+### setID(\<nameID\>)
+Set html cell table id.<br>
+Parameter:<br>
+nameID - String value. <br>
+**Example:**<br>
+`$table->cell(10,0)->setID('tdMessage');`<br>
 
 ### setName(\<name\>)
 Set name and id for a html cell table.<br>
