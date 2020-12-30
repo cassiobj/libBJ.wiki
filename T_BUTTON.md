@@ -3,10 +3,10 @@ Object for button html table.
 
 ## Basic Example:
 
-$tBtLogin=new T_BUTTON("btOk", "OK");
-$tBtLogin->setClass("buttonEnter");
-$tBtLogin->setWidth(60);
-$tBtLogin->setSubmitForm($tForm, "frmLogin.php", "checkLogin");
+$tBtLogin=new T_BUTTON("btOk", "OK");<br>
+$tBtLogin->setClass("buttonEnter");<br>
+$tBtLogin->setWidth(60);<br>
+$tBtLogin->setSubmitForm($tForm, "frmLogin.php", "checkLogin");<br>
 
  
 ## Methods
