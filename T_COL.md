@@ -89,6 +89,19 @@ String with HTML vertical-align Keyword css value
 **Example:**<br>
 `$alignment = $table->cell(0,0)->getVerticalAlign();`<br>
 
+### set(\<content\> )
+Insert content inside cell table object to be converted and printed on real time inside html TD cell.<br>
+<br>
+The content can be an object or data information (string or numeric as example) <br>
+Parameter:<br>
+Content. <br>
+**Example:**<br>
+`$txtName = new T_TEXT("txtName", "TEXT", 60); `<br>
+`$txtName->setClass("inputForm");`<br>
+` `<br>
+`$table->set(0,0, "Name: ") ;`<br>
+`$table->cell(0,0)->set($txtName ) ; // append value in cell and label and field will be printed in same cell table `<br> 
+
 ### setBackgroundColor(\<color\>)
 Set background color of html cell table.<br>
 Parameter:<br>
