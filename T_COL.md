@@ -126,6 +126,25 @@ String with css keyword for a cursor (pointer, auto, etc) .<br>
 **Example:**<br>
 `$table->cell(0,2)->setCursor("pointer");`<br>
 
+### setFunctionOnClick(\<script\>)
+Set javascript code for on click event on a cell table .<br>
+Parameter:<br>
+String with code of javascript. <br>
+**Example:**<br>
+`$script=<<<EOT`<br>
+`var today_date= new Date()`<br>
+`var month=today_date.getMonth()`<br>
+`var today=today_date.getDate()`<br>
+`var year=today_date.getFullYear()`<br>
+` `<br>
+`var months = new Array("Jan", "Feb", "Mar", "Apr", "May", "Jun","Jul", "Aug", "Sep", "Oct", "Nov", "Dec");`<br>
+` `<br>
+` `<br>
+`alert(months[month] + " " + today +  "st, " + year);`<br>
+`EOT;`<br>
+` `<br>
+`$table->cell($line, 2)->setBeforeShow($script);`<br>
+
 ### setHeader(\<value\>)
 Set col into a Header Row .<br>
 Parameter:<br>
