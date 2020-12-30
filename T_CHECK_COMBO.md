@@ -16,8 +16,7 @@ $comboFilter->show();
 ## Methods
 
 ### _construct ()
-Constructor T_COL object.<br>
-Every cell is created automatically by T_TABLE set methods.
+Constructor T_CHECK_COMBOobject.<br>
 Parameter:<br>
 none<br>
 **Example:**<br>
