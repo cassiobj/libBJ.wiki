@@ -19,19 +19,148 @@ text button - String with text showed on button.<br>
 **Example:**<br>
 `$tBtLogin=new T_BUTTON("btOk", "OK");`<br>
 
-### setBackButton()
-Sets button for back history action.<br>
+### getBackgroundColor()
+Get background color of button.<br>
+Return Type:<br>
+String with hex value color or html macro color codes.<br>
+**Example:**<br>
+`$color=$btOK->getBackgroundColor();`<br>
+		
+### getClass()
+Return button class(css).<br>
+Return Type:<br>
+String with class name.<br>
+**Example:**<br>
+`$btSave->setClass($btOK->getClass());`<br>
+
+### getColor()
+Return button color.<br>
+Return Type: String<br>
+String with hex value color or html macro color codes. <br>
+**Example:**<br>
+`$color = $btCancel->getColor();`<br>
+
+### getDisabled()
+Return if button is set as disabled or not.<br>
+Return Type: Boolean<br>
+true for sisable, false for enable<br>
+**Example:**<br>
+`$disabled= $btCancel->getDisabled();`<br>
+
+
+### getHeight()
+Return button height style parameter.<br>
+Return Type: String<br>
+String with height value (the same value that you set)<br>
+**Example:**<br>
+`$height= $btCancel->getHeight();`<br>
+
+### getID()
+Return html button ID.<br>
+Return Type: String<br>
+String with html table id.<br>
+**Example:**<br>
+`$idButton = $btOK->getID();`<br>
+		
+### getName()
+Return name and id button.<br>
+Return Type: String<br>
+String with name button value.<br>
+**Example:**<br>
+`$name = $btOK->getName();`<br>
+
+### getTextAlign()
+Return html cell button text-align style parameter.<br>
+Return Type: String <br>
+String with HTML text-aling Keyword css value
+**Example:**<br>
+`$alignment = $btList->getTextAlign();`<br>
+
+### getWidth()
+Return button style width parameter.<br>
+Return Type: String <br>
+String with widthvalue (the same value that you set)<br>
+**Example:**<br>
+`$width= $btCancel->getWidth();`<br>
+
+### setBackgroundColor(\<color\>)
+Set background color of html table.<br>
+Parameter:<br>
+Color - string with hex value color or html macro color codes.<br>
+**Example:**<br>
+`$btOK->setBackgroundColor("BLUE");`<br>
+
+### setClass(\<class\>)
+Set button class(css).<br>
+Parameter:<br>
+class - String with css class name. <br>
+**Example:**<br>
+`$btOk->setClass('buttonOK');`<br>
+
+### setColor(\<color\>)
+Set color for a button .<br>
+Parameter:<br>
+String with hex value color or html macro color codes. <br>
+**Example:**<br>
+`$BTCancel->setColor('RED');`<br>
+or
+`$btList->setColor('#00FF00');`<br>
+
+### setDisable(\<boolean\>)
+Sets a button to showed as disable button.<br>
+<br>
+Parameter:<br>
+boolean - true for sisable, false for enable.<br>
+**Example:**<br>
+`$btOK->setDisable(true); `<br>
+
+
+### setHeight(\<height\>)
+Set height style param for a html button .<br>
+Parameter:<br>
+String with height value. <br>
+**Example:**<br>
+`$btOk->setHeight('30px');`<br>
+
+
+### setID(\<nameID\>)
+Set html button id.<br>
+Parameter:<br>
+nameID - String value. <br>
+**Example:**<br>
+`$btOK->setID('btOK');`<br>
+ 
+### setName()
+Sets name and ID for a button.<br>
 Parameter:<br>
 **Example:**<br>
 `$tBtBack=new T_BUTTON("btBack", "Back");`<br>
-`$tBtBack->setBackButton();`<br>
+`$tBtBack->setName("btBackHistory"); // re-setting name `<br>
 
-### setSubmitForm(\<form object\>, \<link for webpage\>, \<name javascript function\> )
-Sets button parameter for submit action.<br>
+		
+### setTextAlign(\<align type\>)
+Sets a button with specified alignment.<br>
+It will set text-align in style string. Then it can overload the text-align parameter inside a class.<br>
+<br>
 Parameter:<br>
-form object - Object T_FORM previous created.<br>
-link for webpage - String with adress for page.<br>
-name javascript function - String with name of javascript function that will be executed when button is pressed.<br>
+align type - HTML text-aling Keyword css values (left, right, justified, center, etc ). you also can use non standard values ( -moz-center , inherit)
 **Example:**<br>
-`$tBtLogin=new T_BUTTON("btOk", "OK");`<br>
-`$tBtLogin->setSubmitForm($tForm, "frmLogin.php", "checkLogin");`<br>
+`$btYear->setTextAlign("middle"); `<br>
+
+
+### setWidth(\<width\>)
+Set width style param for a html button .<br>
+Parameter:<br>
+String with width value. <br>
+**Example:**<br>
+`$btOk->setWidth('300px');`<br>
+
+### show()
+Print html button from button object.<br>
+<br>
+Parameter:<br>
+**Example:**<br>
+`$btOk->show(); `<br>
+
+		
+
