@@ -43,7 +43,7 @@ String with hex value color or html macro color codes. <br>
 ### getDisabled()
 Return if button is set as disabled or not.<br>
 Return Type: Boolean<br>
-true for sisable, false for enable<br>
+true for disable, false for enable<br>
 **Example:**<br>
 `$disabled= $btCancel->getDisabled();`<br>
 
@@ -110,7 +110,7 @@ or
 Sets a button to showed as disable button.<br>
 <br>
 Parameter:<br>
-boolean - true for sisable, false for enable.<br>
+boolean - true for disable, false for enable.<br>
 **Example:**<br>
 `$btOK->setDisable(true); `<br>
 
