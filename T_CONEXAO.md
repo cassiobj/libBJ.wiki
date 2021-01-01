@@ -2,10 +2,10 @@
 Object for MYSQL connection.
 
 ## Basic Example:
-
-$conn = new T_CONEXAO ( '192.168.15.4', $dbUser, $dbPass, $dbName );
-$conn->connect ();
- 
+<br>
+$conn = new T_CONEXAO ( '192.168.15.4', $dbUser, $dbPass, $dbName );<br>
+$conn->connect ();<br>
+ <br>
 ## Methods
 
 ### _constructor (\<host\>, \<user\>, \<password\>, \<schema\>)
